@@ -11,7 +11,7 @@ export default function Projects() {
       </p>
       
       <div className={styles.grid}>
-        <Link href="/projets/portfolio"className={styles.card}>
+        <Link href="/projets/portfolio" className={styles.card}>
           <h2>Portfolio Personnel</h2>
           <p>Site web moderne construit avec Next.js</p>
           <div className={styles.tags}>
