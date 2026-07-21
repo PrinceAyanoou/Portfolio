@@ -1,5 +1,6 @@
 import styles from "./page.module.css"
 import Tag from "../components/Tag/Tag"
+import Link from "next/link"
 
 const technologies = [
   "React",
@@ -24,9 +25,9 @@ export default function Home() {
           avec React, Next.js et Node.js.
         </p>
         <div className={styles.heroButtons}>
-          <a href="#projects" className={`${styles.btn} ${styles.btnPrimary}`}>
+          <Link href="/projets" className={`${styles.btn} ${styles.btnPrimary}`}>
             Voir mes projets
-          </a>
+          </Link>
           <a href="#contact" className={`${styles.btn} ${styles.btnSecondary}`}>
             Me contacter
           </a>
